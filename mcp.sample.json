@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pbi-measure-compare": {
+      "command": "C:/path/to/.venv/Scripts/python.exe",
+      "args": ["-m", "pbi_measure_compare.server"]
+    }
+  }
+}
